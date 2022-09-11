@@ -15,7 +15,7 @@ This project implemented a NTIA Conformance Checker that checks whether a softwa
 * Project Repository:
 > [ntia-conformance-checker.](https://github.com/spdx/ntia-conformance-checker)
 * Pull Request:
-> [Fixed the parse_file function in parse_anything](https://github.com/spdx/tools-python/pull/223)
+> [Fixed the parse_file function in parse_anything.](https://github.com/spdx/tools-python/pull/223)
 ## Phase 2: Integrating the NTIA Conformance Checker into the SPDX Online Tool Deliverables
 * Integrated the NTIA Conformance Checker into [spdx-online-tools](https://github.com/spdx/spdx-online-tools)
 > Implemented a ntia_conformance_checker.html page on the [SPDX Online Tool](https://tools.spdx.org/app/) website.
