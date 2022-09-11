@@ -24,6 +24,6 @@ This project implemented a NTIA Conformance Checker that checks whether a softwa
 * Pull Request:
 > [Added the NTIA Conformance Checker to the SPDX Online Tools.](https://github.com/spdx/spdx-online-tools/pull/391)
 ## A note to my mentors
-Firstly, I want to thank my mentors [@licquia](https://github.com/licquia), [@nishakm](https://github.com/nishakm), [@goneall](https://github.com/goneall), and [@kestewart](https://github.com/kestewart) for their continuous guidance and support. Thank you guys so much for supporting and helping me throughout the project! I know it is only 12+ program but I really enjoyed every single meeting we had. As someone who has never contributed to open source prior to GSoC, I think you guys really did a great job with introducing me to open source. It was an absolute pleasure working with you and I will try to stay connected with the community in the future!
+Firstly, I want to thank my mentors [@licquia](https://github.com/licquia), [@nishakm](https://github.com/nishakm), [@goneall](https://github.com/goneall), and [@kestewart](https://github.com/kestewart) for their continuous guidance and support. Thank you guys so much for being there for me throughout the project! I know it is only 12+ program but I really enjoyed every single meeting we had. As someone who has never contributed to open source prior to GSoC, I think you guys really did a great job with introducing me to open source. It was an absolute pleasure working with you and I will try to stay connected with the community in the future!
 
 
