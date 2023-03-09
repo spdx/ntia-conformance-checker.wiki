@@ -1,3 +1,6 @@
+Project Origin:
+This project originated as a Google Summer of Code project described in the sections below. It is currently being maintained as part of the SPDX community and may no longer match the details described below. See the Project README for the current state
+
 # Project overview:
 The minimum constituent parts of an overall Software Bill of Material (SBOM) – referred to as NTIA’s minimum elements – are three broad, interrelated areas (Data Fields, Automation Support, and Practices and Processes). These elements will enable an evolving approach to software transparency, capturing both the technology and the functional operation. The purpose of this project is to check if an SBOM document contains the minimum required data fields such as the supplier name, component name, component version, unique identifiers, dependency relationships, author of the SBOM, and timestamps.
 # Abstract:
