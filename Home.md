@@ -4,12 +4,15 @@ Welcome to the ntia-conformance-checker wiki!
 
 - 2026: TBA
   - Contributor: TBA
+  - Mentors: Arthit Suriyawongkul, John Speed Meyers
   - Report: TBA
 - [2025: Conformance Checker for SPDX AI SBOM][gsoc2025]
-  - Contributor: Arthit Suriyawongkul / Mentors: Gary O, Rohit Lodha, John Speed Meyers
+  - Contributor: Arthit Suriyawongkul
+  - Mentors: Gary O, Rohit Lodha, John Speed Meyers
   - Report: [[Adding-SPDX-3.0-Support]]
 - [2022: SBOM Conformance Checker Proposal][gsoc2022]
-  - Contributor: Joshua Lin / Mentors: Gary O, Kate Stewart, nnk, Jeff Licquia
+  - Contributor: Joshua Lin
+  - Mentors: Gary O, Kate Stewart, nnk, Jeff Licquia
   - Report: [[Project-Origin]]
 
 [gsoc2022]: https://summerofcode.withgoogle.com/archive/2022/projects/J8JDnuoM
