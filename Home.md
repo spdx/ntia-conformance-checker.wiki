@@ -31,7 +31,7 @@ Welcome to the ntia-conformance-checker wiki!
 - [2024 CISA SBOM Framing Software Component Transparency][cisa2024]
 - [2025 CISA SBOM Minimum Elements][cisa2025] (draft for public comments)
 - [BSI TR-03183-2: Cyber Resilience Requirements for Manufacturers and Products - Part 2: Software Bill of Materials (SBOM) Version 2.1.0][bsi2025]
-- [Software Bill of Materials (SBOM) for Artificial Intelligence - Minimum Elements][g7aisbom]
+- [Software Bill of Materials (SBOM) for Artificial Intelligence - Minimum Elements][g7aisbom] - G7 Cybersecurity Working Group
 
 [ntia2021]: https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom
 [cisa2024]: https://www.cisa.gov/resources-tools/resources/framing-software-component-transparency-2024
