@@ -5,7 +5,7 @@ Welcome to the ntia-conformance-checker wiki!
 - [2026: CISA 2025 SBOM Conformance and SPDX 3 Support][gsoc2026]
   - Contributor: Induwara Gunasena
   - Mentors: Arthit Suriyawongkul, John Speed Meyers, Rohit Lodha, Mohammad-Ali A'râbi
-  - Report: TBA
+  - Report: [[Add graph traversal and BSI TR‐03183‐2]]
 - [2025: Conformance Checker for SPDX AI SBOM][gsoc2025]
   - Contributor: Arthit Suriyawongkul
   - Mentors: Gary O'Neall, John Speed Meyers, Rohit Lodha
