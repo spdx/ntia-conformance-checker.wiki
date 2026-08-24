@@ -2,7 +2,7 @@ Welcome to the ntia-conformance-checker wiki!
 
 ## Google Summer of Code
 
-- [2026: CISA 2025 SBOM Conformance and SPDX 3 Support][gsoc2026]
+- [2026: BSI TR-03183-2 Conformance and Structural Graph Validation for SPDX SBOMs][gsoc2026]
   - Contributor: Induwara Gunasena
   - Mentors: Arthit Suriyawongkul, John Speed Meyers, Rohit Lodha, Mohammad-Ali A'râbi
   - Report: [[BSI-Compliance-and-Graph-Validation]]
